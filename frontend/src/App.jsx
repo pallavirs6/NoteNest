@@ -4,7 +4,7 @@ import { io } from "socket.io-client";
 import ReactMarkdown from "react-markdown";
 import { jsPDF } from "jspdf";
 
-const API = import.meta.env.VITE_API_URL || "http://localhost:3001";
+const API_URL = "https://notenest-backend-pesq.onrender.com/api";
 const api = axios.create({ baseURL: `${API}/api` });
 const blankNote = { title: "", content: "", tags: "", colour: "cream", pinned: false };
 const colours = ["cream", "pink", "blue", "green", "purple", "yellow"];
